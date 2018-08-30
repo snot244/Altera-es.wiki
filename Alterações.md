@@ -1,0 +1,26 @@
+Alterações a serem feitas.
+
+- Dando dano área neutra.
+- Inventário fechando ao mudar a pagina.
+- Colocar veiculo de inv para vir ligado ao ser pego e as vezes ele some.
+- Colocar interiores originais nas casas.
+- Retirar os veiculos das casas.
+- Retirar NPCS das ruas.
+- Retirar lanchonetes das ruas, deixando apenas a do payday.
+- Arrumar minimapa deixar redondo.
+- Retirar armas das costas.
+- Colocar para pular o tutorial.
+- Dando lag ao entrar na 24/7 lagando.
+- Retirar esgoto.
+- Morro não esta pontuando.
+- Retirar orelhões das ruas.
+- Remover hq de helper.
+- Interior groove street bugado.
+- Pegando procurado dentro da arena, Morrendo novamente depois que morre e indo para o limbo.
+- Colocar seta para sair das lojas.
+- Comando trazer carro não funciona.
+- Inventário fechando ao utilizar algum item.
+- Quando uma pessoa esta utilizando um veiculo de inv e outra pega os veiculos quebram.
+- Criar interior para o mercado negro e passar turo para dentro.
+- /pedircontas vai para o respawn civil colocar para continuar no loval.
+- Cai do jetpack ao abrir inventário.
