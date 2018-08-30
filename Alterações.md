@@ -10,7 +10,7 @@ Alterações a serem feitas.
 - Arrumar minimapa deixar redondo.
 - Retirar armas das costas.
 - Colocar para pular o tutorial.
-- Dando lag ao entrar na 24/7 lagando.
+- Lag ao entrar na 24/7 devido a veículos bugados.
 - Retirar esgoto.
 - Morro não esta pontuando.
 - Retirar orelhões das ruas.
