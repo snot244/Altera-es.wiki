@@ -2,7 +2,7 @@ Alterações a serem feitas.
 
 - Dando dano área neutra.
 - Inventário fechando ao mudar a pagina.
-- Colocar veiculo de inv para vir ligado ao ser pego e as vezes ele some.
+- Colocar veiculo de inv para vir ligado ao ser pego.
 - Colocar interiores originais nas casas.
 - Retirar os veiculos das casas.
 - Retirar NPCS das ruas.
