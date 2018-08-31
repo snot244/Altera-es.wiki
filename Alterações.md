@@ -24,3 +24,6 @@ Alterações a serem feitas.
 - Criar interior para o mercado negro e passar turo para dentro.
 - /pedircontas vai para o respawn civil colocar para continuar no loval.
 - Cai do jetpack ao abrir inventário.
+- Skin marcando como desconhecida não mostrando id.
+- Caixa de itens não mostra o números de itens contidos nela.
+- Arrumar mansão maddogg
