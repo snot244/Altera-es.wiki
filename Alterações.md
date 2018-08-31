@@ -1,4 +1,4 @@
-**  Alterações a serem feitas.**
+**Alterações a serem feitas**
 
 - Dando dano área neutra e dando para pegar arma.
 - Inventário fechando ao mudar a pagina.
