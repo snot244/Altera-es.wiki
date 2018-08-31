@@ -29,7 +29,7 @@
 - Arrumar mansão maddogg.
 - Itens não estão sumindo do chão.
 
-======================================================================================================================
+================================================================
 **Organizações**
 - Separar organizações por categoria no /orgs e renumer as mesmas.
 - Colocar hq BOMBEIROS no local dos caminhoneiros e colocar como emprego.
