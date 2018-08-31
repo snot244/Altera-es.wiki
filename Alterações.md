@@ -35,13 +35,13 @@
 - Colocar hq BOMBEIROS no local dos caminhoneiros e colocar como emprego.
 - Transferir org SWAT para onde fica a ROTA assim deixando a mesma cor e deixando existir a organização ROTA.
 - Colocar EXERCITO na cor #00660c.
-- Colocar POLICIA CIVIL na cor #6b4700.
-- Colocar POLICIA FEDERAL na cor #917662.
-- Colocar ASFARC na cor #b40184.
-- Colocar BALLAS na cor #84029b.
-- Colocar TRIAD na cor #a4d1ff.
-- Colocar AZTECAS na cor #2239e0.
-- Colocar REPORTERES na cor #edd893.
-- Colocar REPORTERES na cor #edd893.
-- Colocar REPORTERES na cor #edd893.
+- Colocar POLICIA CIVIL na cor #6b4700
+- Colocar POLICIA FEDERAL na cor #917662
+- Colocar ASFARC na cor #b40184
+- Colocar BALLAS na cor #84029b
+- Colocar TRIAD na cor #a4d1ff
+- Colocar AZTECAS na cor #2239e0
+- Colocar REPORTERES na cor #edd893
+- Colocar REPORTERES na cor #edd893
+- Colocar REPORTERES na cor #edd893
  
