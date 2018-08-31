@@ -31,10 +31,10 @@
 
 ================================================================
 **Organizações**
-- Separar organizações por categoria no /orgs e renumer as mesmas.
-- Colocar hq BOMBEIROS no local dos caminhoneiros e colocar como emprego.
-- Transferir org SWAT para onde fica a ROTA assim deixando a mesma cor e deixando existir a organização ROTA.
-- Colocar EXERCITO na cor #00660c.
+- Separar organizações por categoria no /orgs e renumerar as mesmas
+- Colocar hq BOMBEIROS no local dos caminhoneiros e colocar como emprego
+- Transferir org SWAT para onde fica a ROTA assim deixando a mesma cor e deixando existir a organização ROTA
+- Colocar EXERCITO na cor #00660c
 - Colocar POLICIA CIVIL na cor #6b4700
 - Colocar POLICIA FEDERAL na cor #917662
 - Colocar ASFARC na cor #b40184
