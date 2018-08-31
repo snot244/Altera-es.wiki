@@ -1,6 +1,6 @@
-  Alterações a serem feitas.
+**  Alterações a serem feitas.**
 
-- Dando dano área neutra.
+- Dando dano área neutra e dando para pegar arma.
 - Inventário fechando ao mudar a pagina.
 - Colocar veiculo de inv para vir ligado ao ser pego.
 - Colocar interiores originais nas casas.
@@ -28,3 +28,20 @@
 - Caixa de itens não mostra o números de itens contidos nela.
 - Arrumar mansão maddogg.
 - Itens não estão sumindo do chão.
+
+======================================================================================================================
+**Organizações**
+- Separar organizações por categoria no /orgs e renumer as mesmas.
+- Colocar hq BOMBEIROS no local dos caminhoneiros e colocar como emprego.
+- Transferir org SWAT para onde fica a ROTA assim deixando a mesma cor e deixando existir a organização ROTA.
+- Colocar EXERCITO na cor #00660c.
+- Colocar POLICIA CIVIL na cor #6b4700.
+- Colocar POLICIA FEDERAL na cor #917662.
+- Colocar ASFARC na cor #b40184.
+- Colocar BALLAS na cor #84029b.
+- Colocar TRIAD na cor #a4d1ff.
+- Colocar AZTECAS na cor #2239e0.
+- Colocar REPORTERES na cor #edd893.
+- Colocar REPORTERES na cor #edd893.
+- Colocar REPORTERES na cor #edd893.
+ 
