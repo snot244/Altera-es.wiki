@@ -26,4 +26,5 @@ Alterações a serem feitas.
 - Cai do jetpack ao abrir inventário.
 - Skin marcando como desconhecida não mostrando id.
 - Caixa de itens não mostra o números de itens contidos nela.
-- Arrumar mansão maddogg
+- Arrumar mansão maddogg.
+- Itens não estão sumindo do chão.
