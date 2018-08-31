@@ -1,4 +1,4 @@
-Alterações a serem feitas.
+  Alterações a serem feitas.
 
 - Dando dano área neutra.
 - Inventário fechando ao mudar a pagina.
